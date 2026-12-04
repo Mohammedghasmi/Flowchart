@@ -1,0 +1,6 @@
+1_Start
+2_A=10
+3_B=5
+4_A/B=C
+5_Pirint=C
+6_End
